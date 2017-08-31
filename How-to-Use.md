@@ -1,8 +1,6 @@
 ## Step 1 | Map The Route and Export .KML File
 
-The first thing required is to map whatever route you desire.  
-
-Navigate to Google's [My Maps](https://www.google.com/maps/about/mymaps/) and begin creating your route.
+The first thing required is to map whatever route you desire.  Navigate to Google's [My Maps](https://www.google.com/maps/about/mymaps/) and begin creating your route.
 
 **Note:**  _If you don't already have a Google account you'll need to create one.  Unfortunately, after you do this, they will own your soul (and your data)._
 
@@ -117,4 +115,21 @@ Once you finish changing the above 3 variables, save and run the module.  If all
 
 Now that the hard part is over it's time to reap the rewards of your hard work.  Navigate to your main Python directory and you should have a .CSV file named whatever you chose for the csvfile variable.
 
+If you have have excel installed on your computer, you should be able to simply double click the file to open it.  If you use another .CSV reading program, you're on your own.
+
+**Note:**  _I added the "Latitude, Longitude, Distance, and Elevation" labels in excel.  All values are in meters.  If you prefer different units, conversions are easy in Excel.  If you want to code in different units, by all means, create an issue or make a branch._
+
+<p align="">
+<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Data_Columns.png?raw=true" height="300">
+</p>
+
+To get an idea of what you're dealing with, graph the elevation on the y-axis and the distance on the x-axis.  Voilà!  Killer custom elevation profile.
+
+<p align="center">
+<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Elevation_Profile.png?raw=true" height="400">
+</p>
+
+
 ## Step 5 | Make Sick Art!
+
+WORK IN PROGRESS....
