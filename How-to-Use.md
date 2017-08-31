@@ -52,7 +52,7 @@ Navigate to Google's [My Maps](https://www.google.com/maps/about/mymaps/) and be
 
 ## Step 2 | Use .KML File to Pull Out Dirty Latitude/Longitude Data
 
-Now we have the .KML file that contains the latitude and longitude points of the route we created.  Our next step is to convert this file to a use-able format for our Python script.
+Now we have the .KML file that contains the latitude and longitude points of the route we created.  Our next step is to convert this file to a use-able format for the Elevate Python script.
 
 **1. Open the .KML file in Google Earth.**
 
