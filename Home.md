@@ -21,10 +21,10 @@ You decide first and foremost you want your art to communicate "I not a NoOb," s
 
 After settling on "elevation" as the theme of your sure to be [George-Bush-Jr.-esque art piece](http://img.gawkerassets.com/img/18e11sbhb2vf9jpg/original.jpg), you sit down and develop a slightly over-complicated little method to:
 
-1. [Map the route you took and export a .KMZ file to Google Earth](https://github.com/cbrum11/elevate/wiki/Step-1-%7C-Map-Route-and-Export-.KMZ-file-to-Google-Earth#test-area)
-2. Use the .KMZ File to pull out dirty latitude/longitude data from your super sweet route
-3. Use a Python script to clean/format the lat/long values, request elevation data from Google Maps API, and place all this data in a .csv file.
-4. Open the .csv file and graph that motha'.
-5. CREATE SOME SICK ART [WORK IN PROGRESS]
+1. [Map the route you took and export a .KMZ file to Google Earth](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-1--map-the-route-and-export-kmz-file)
+2. [Use the .KMZ File to pull out dirty latitude/longitude data from your super sweet route](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-2--use-kmz-file-to-pull-out-dirty-latitudelongitude-data)
+3. [Use a Python script to clean/format the lat/long values, request elevation data from Google Maps API, and place all this data in a .csv file](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-3--use-a-python-script-to-create-csv-elevation-file)
+4. [Open the .csv file and graph that motha'](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-4--open-the-csv-file-and-graph-that-motha)
+5. [CREATE SOME SICK ART](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-5--make-sick-art)
 
 
