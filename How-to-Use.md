@@ -1,9 +1,15 @@
-## Main Steps Table of Contents
+# How to Use Table of Contents
+
+This guide will show you how to use the Elevate script to create your own custom elevation profiles.
 
 [Step 1 | Map The Route and Export .KML File](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-1--map-the-route-and-export-kml-file)
+
 [Step 2 | Use .KML File to Pull Out Dirty Latitude/Longitude Data](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-2--use-kml-file-to-pull-out-dirty-latitudelongitude-data)
+
 [Step 3 | Use the Elevate Python Script to Create .CSV Elevation File](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-3--use-the-elevate-python-script-to-create-csv-elevation-file)
+
 [Step 4 | Open the .CSV File and Graph That Motha'](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-4--open-the-csv-file-and-graph-that-motha)
+
 [Step 5 | Make Sick Art!](https://github.com/cbrum11/elevate/wiki/How-to-Use#step-5--make-sick-art)
 
 ## Step 1 | Map The Route and Export .KML File
