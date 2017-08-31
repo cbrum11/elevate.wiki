@@ -1,4 +1,3 @@
-# Overview
 This wiki will walk through how to use Google Maps and a custom Python script to graph the elevation profile of any route you choose (and then make some sweet art from it).
 
 <p align="center">
