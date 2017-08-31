@@ -1,4 +1,4 @@
-# How to Use Table of Contents
+# "How to Use" Table of Contents
 
 This guide will show you how to use the Elevate script to create your own custom elevation profiles.
 
