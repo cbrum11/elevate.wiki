@@ -72,10 +72,49 @@ Delete everything in the data except the values between the <coordinates> bracke
 
 ## Step 3 | Use the Elevate Python Script to Create .CSV Elevation File 
 
-1. clean/format the lat/long values, 
-2. request elevation data from Google Maps API, 
-3. Place all this data in a .csv file.
+The Elevate Python script works by completing 3 main tasks:
+
+1. Clean/format the lat/long values
+2. Request elevation data from Google Maps API
+3. Place all this data in a .csv file
+
+The following Python modules are needed to properly run the Elevate Python script.  If you do not have them, simply enter the following commands in console.
+
+* Requests
+`pip install requests`
+* Numpy
+`pip install numpy`
+* Math
+`comes with standard Python download`
+* CSV
+`comes with standard Python download`
+
+To run the Elevate script, you will also need your own Google Maps Elevation API key.  [Follow these instructions](https://developers.google.com/maps/documentation/elevation/start#get-a-key) to get your own API key.
+
+Once you have an API key downloaded, [download the Elevate repository](https://github.com/cbrum11/elevate.git) in whatever manner you choose.  Place both **elevate_execute.py** and **elevate_functions.py** into your primary Python directory. 
+
+<p align="">
+<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Main_Directory.png?raw=true" height="100">
+</p>
+
+Open **elevate_execute.py** with IDLE (or your primary Python IDE of choice).  Replace the following variables at the top of the file with arguments that match your specific system.
+
+<p align="">
+<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Custom_Variables.png?raw=true" height="200">
+</p>
+
+Once you finish changing the above 3 variables, save and run the module.  If all went well you should see...
+
+<p align="">
+<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Success.PNG?raw=true" height="200">
+</p>
+
+**IMPORTANT NOTE:**  _If running the script gives you an error that mentions security certificates, the certifi module bug is likely crushing your dreams.  Simply rollback to an earlier version of certifi with the following console command and re-run the module._
+
+`pip uninstall -y certifi && pip install certifi==2015.04.28`
 
 ## Step 4 | Open the .CSV File and Graph That Motha'
+
+Now that the hard part is over it's time to reap the rewards of your hard work.  Navigate to your main Python directory and you should have a .CSV file named whatever you chose for the csvfile variable.
 
 ## Step 5 | Make Sick Art!
