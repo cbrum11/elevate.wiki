@@ -131,7 +131,7 @@ Now that the hard part is over it's time to reap the rewards of your work.  Navi
 
 If you have have excel installed on your computer, you should be able to simply double click the file to open it.  If you use another .CSV reading program, you're on your own.
 
-**Note:**  _I added the "Latitude, Longitude, Distance, and Elevation" labels in excel.  All values are in meters.  If you prefer different units, conversions are easy in Excel.  If you want to code in different units, by all means, create an issue or make a branch._
+**Note:**  _I added the "Latitude, Longitude, Distance, and Elevation" labels in excel.  All values are in meters.  If you prefer different units, conversions are easy in Excel.  If you want to code-in different units, by all means, create an issue or make a branch._
 
 <p align="">
 <img src="https://github.com/cbrum11/elevate/blob/master/IMG/Data_Columns.png?raw=true" height="300">
