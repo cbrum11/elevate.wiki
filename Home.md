@@ -2,7 +2,7 @@
 This wiki will walk through how to use Google Maps and a custom Python script to graph the elevation profile of any route you choose (and then make some sweet art from it).
 
 <p align="center">
-<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Route_And_Profile.png?raw=true" height="400">
+<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Route_And_Profile.png?raw=true" height="600">
 </p>
 
 Although the Google Map API's are relatively straight forward when finding the elevation of a point (or the elevations on a straight line between two points), they do not provide much assistance in retrieving elevation data _**along a custom route.**_  They also do not provide an easy way to find the necessary latitude and longitude coordinates of a custom route (which are required when making an elevation request).  
