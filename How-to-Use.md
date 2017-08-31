@@ -127,7 +127,7 @@ Once you finish changing the above 3 variables, save and run the module.  If all
 
 ## Step 4 | Open the .CSV File and Graph That Motha'
 
-Now that the hard part is over it's time to reap the rewards of your hard work.  Navigate to your main Python directory and you should have a .CSV file named whatever you chose for the csvfile variable.
+Now that the hard part is over it's time to reap the rewards of your work.  Navigate to your main Python directory and you should have a .CSV file named whatever you chose for the csvfile variable.
 
 If you have have excel installed on your computer, you should be able to simply double click the file to open it.  If you use another .CSV reading program, you're on your own.
 
