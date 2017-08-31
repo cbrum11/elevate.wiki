@@ -54,7 +54,7 @@ Navigate to Google's [My Maps](https://www.google.com/maps/about/mymaps/) and be
 
 Now we have the .KML file that contains the latitude and longitude points of the route we created.  Our next step is to convert this file to a use-able format for our Python script.
 
-**1. Open the .KML file in Google Earth.  **
+**1. Open the .KML file in Google Earth.**
 
 If you do not have Google Earth, you can download it [HERE](https://www.google.com/earth/download/gep/agree.html).  Once it's installed, you should be able to click the .KML file to open it in Google Earth.  Once it is opened, you should see something similar to the following.
 
@@ -62,7 +62,7 @@ If you do not have Google Earth, you can download it [HERE](https://www.google.c
 <img src="https://github.com/cbrum11/elevate/blob/master/IMG/Right_Click.png?raw=true" height="300">
 </p>
 
-**2. Right Click the Blue Route Line, Choose "Copy", and then Paste the Data Into Your Favorite Text Editor.  **
+**2. Right Click the Blue Route Line, Choose "Copy", and then Paste the Data Into Your Favorite Text Editor.**
 
 Delete everything in the data except the values between the <coordinates> brackets.  You should end up with something similar to the following image.  Make sure the data begins at the very top of the .txt file and no spaces exist.  Finally, save the coordinates .txt file with any name you wish.
 
