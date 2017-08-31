@@ -21,7 +21,7 @@ You decide first and foremost you want your art to communicate "I not a NoOb," s
 
 After settling on "elevation" as the theme of your sure to be [George-Bush-Jr.-esque art piece](http://img.gawkerassets.com/img/18e11sbhb2vf9jpg/original.jpg), you sit down and develop a slightly over-complicated little method to:
 
-1. Map the route you took and export a .KMZ file to Google Earth
+1. [Map the route you took and export a .KMZ file to Google Earth](https://github.com/cbrum11/elevate/wiki/Step-1-%7C-Map-Route-and-Export-.KMZ-file-to-Google-Earth/_edit#test-area)
 2. Use the .KMZ File to pull out dirty latitude/longitude data from your super sweet route
 3. Use a Python script to clean/format the lat/long values, request elevation data from Google Maps API, and place all this data in a .csv file.
 4. Open the .csv file and graph that motha'.
