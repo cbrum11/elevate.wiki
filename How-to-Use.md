@@ -70,7 +70,7 @@ Delete everything in the data except the values between the <coordinates> bracke
 <img src="https://github.com/cbrum11/elevate/blob/master/IMG/Text_File_Edit.png?raw=true" height="">
 </p>
 
-## Step 3 | Use a Python Script to Create .CSV Elevation File 
+## Step 3 | Use the Elevate Python Script to Create .CSV Elevation File 
 
 1. clean/format the lat/long values, 
 2. request elevation data from Google Maps API, 
