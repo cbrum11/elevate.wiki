@@ -140,7 +140,7 @@ If you have have excel installed on your computer, you should be able to simply 
 To get an idea of what you're dealing with, graph the elevation on the y-axis and the distance on the x-axis.  Voilà!  Killer custom elevation profile.
 
 <p align="center">
-<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Elevation_Profile.png?raw=true" height="400">
+<img src="https://github.com/cbrum11/elevate/blob/master/IMG/Elevation_Profile.png?raw=true" height="300">
 </p>
 
 
