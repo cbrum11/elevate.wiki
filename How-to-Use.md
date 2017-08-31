@@ -76,7 +76,7 @@ If you do not have Google Earth, you can download it [HERE](https://www.google.c
 
 **2. Right Click the Blue Route Line, Choose "Copy", and then Paste the Data Into Your Favorite Text Editor.**
 
-Delete everything in the data except the values between the <coordinates> brackets.  You should end up with something similar to the following image.  Make sure the data begins at the very top of the .txt file and no spaces exist.  Finally, save the coordinates .txt file with any name you wish.
+Delete everything in the data except the values between the "coordinates" brackets.  You should end up with something similar to the following image.  Make sure the data begins at the very top of the .txt file and no spaces exist.  Finally, save the coordinates .txt file with any name you wish.
 
 <p align="">
 <img src="https://github.com/cbrum11/elevate/blob/master/IMG/Text_File_Edit.png?raw=true" height="">
